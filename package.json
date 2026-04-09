@@ -1,0 +1,11 @@
+{
+  "name": "subscription-management-hub",
+  "version": "1.0.0",
+  "description": "Root package file for running frontend and backend concurrently.",
+  "scripts": {
+    "dev": "npx concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && node index.js",
+    "client": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  }
+}
